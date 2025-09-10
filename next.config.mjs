@@ -11,9 +11,7 @@ const nextConfig = {
   },
   compiler: {
     removeConsole: process.env.NODE_ENV === "production"
-  },
-  // Ensure the service worker under public/ is served verbatim
-  output: 'standalone'
+  }
 };
 
 export default nextConfig;
